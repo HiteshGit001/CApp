@@ -1,0 +1,3082 @@
+[
+  {
+    "id": "bundle-001",
+    "title": "Santorini Escape: Luxury Suite Overlooking Skylines",
+    "destination": "Santorini, Greece",
+    "type": "City Getaway",
+    "price": 627,
+    "duration": "4 Days, 3 Nights",
+    "rating": 4.4,
+    "reviewsCount": 25,
+    "tags": [
+      "City Getaway",
+      "Adventure",
+      "Guided Tour",
+      "National Park",
+      "Eco-Friendly"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip premium economy included",
+      "accommodation": "Modern Luxury Suite Overlooking Skylines",
+      "activities": [
+        "Private Historical Landmarks Walk",
+        "Sake & Culinary Food Tour",
+        "Broadway-Style Show Tickets"
+      ],
+      "meals": "Breakfast Included Daily"
+    }
+  },
+  {
+    "id": "bundle-002",
+    "title": "Kyoto Escape: Beach Pavilion Suite",
+    "destination": "Kyoto, Japan",
+    "type": "Beach Resort",
+    "price": 1154,
+    "duration": "5 Days, 4 Nights",
+    "rating": 4.5,
+    "reviewsCount": 38,
+    "tags": [
+      "Beach Resort",
+      "All-Inclusive",
+      "Family Friendly",
+      "Spa Access",
+      "Pool"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1506929562872-bb421503ef21?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "First-class round-trip flights included",
+      "accommodation": "Sunset Beach Pavilion Suite",
+      "activities": [
+        "Dolphin Watching Cruise",
+        "Private Island Picnic",
+        "Kayaking Through Mangroves"
+      ],
+      "meals": "Half-Board (Breakfast & Dinner)"
+    }
+  },
+  {
+    "id": "bundle-003",
+    "title": "Amalfi Coast Escape: Private Game Reserve Villa",
+    "destination": "Amalfi Coast, Italy",
+    "type": "Safari Experience",
+    "price": 1681,
+    "duration": "6 Days, 5 Nights",
+    "rating": 4.5,
+    "reviewsCount": 51,
+    "tags": [
+      "Safari Experience",
+      "Culture",
+      "Foodie",
+      "Local Guide",
+      "City Center"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + airport transfer",
+      "accommodation": "Exclusive Private Game Reserve Villa",
+      "activities": [
+        "Sunrise & Sunset Open-Jeep Game Drives",
+        "Bush Walk Safari",
+        "Stargazing Astronomy Session"
+      ],
+      "meals": "Gourmet Breakfast & Free Drinks"
+    }
+  },
+  {
+    "id": "bundle-004",
+    "title": "Bali Escape: Eco-Lodge with Panoramic Mountain",
+    "destination": "Bali, Indonesia",
+    "type": "Mountain Adventure",
+    "price": 858,
+    "duration": "7 Days, 6 Nights",
+    "rating": 4.6,
+    "reviewsCount": 64,
+    "tags": [
+      "Mountain Adventure",
+      "Wellness",
+      "Yoga Retreat",
+      "All-Inclusive",
+      "Relaxation"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip flights included (1 layover)",
+      "accommodation": "Alpine Eco-Lodge with Panoramic Mountain Views",
+      "activities": [
+        "Helicopter Mountain Landing",
+        "Alpine Photography Tour",
+        "Canyoning Guided Adventure"
+      ],
+      "meals": "Fully Catered Private Chef Included"
+    }
+  },
+  {
+    "id": "bundle-005",
+    "title": "Swiss Alps Escape: Sunset Ocean-View Villa",
+    "destination": "Swiss Alps, Switzerland",
+    "type": "Villa + Flights",
+    "price": 1535,
+    "duration": "8 Days, 7 Nights",
+    "rating": 4.7,
+    "reviewsCount": 77,
+    "tags": [
+      "Villa + Flights",
+      "Nature",
+      "Wildlife",
+      "Safari",
+      "Camera Friendly"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1540553016722-983e48a2cd10?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + VIP lounge access",
+      "accommodation": "Luxury Sunset Ocean-View Villa",
+      "activities": [
+        "Infinity Poolside Cabana Reservation",
+        "Private Beach Dinner",
+        "Snorkeling Excursion"
+      ],
+      "meals": "Breakfast & Lunch Included"
+    }
+  },
+  {
+    "id": "bundle-006",
+    "title": "Maui Escape: Boutique Hotel Double Room",
+    "destination": "Maui, Hawaii, USA",
+    "type": "City Getaway",
+    "price": 762,
+    "duration": "9 Days, 8 Nights",
+    "rating": 4.8,
+    "reviewsCount": 90,
+    "tags": [
+      "City Getaway",
+      "Scenic Views",
+      "Infinity Pool",
+      "Romantic",
+      "Highly Rated"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip economy flight included",
+      "accommodation": "Historic Boutique Hotel Double Room",
+      "activities": [
+        "Priority Museum & Art Gallery Entry",
+        "Guided Architecture Tour",
+        "Michelin-Starred Dinner"
+      ],
+      "meals": "All-Inclusive (Meals & Drinks)"
+    }
+  },
+  {
+    "id": "bundle-007",
+    "title": "Reykjavik Escape: Overwater Bungalow with Lagoon",
+    "destination": "Reykjavik, Iceland",
+    "type": "Beach Resort",
+    "price": 1289,
+    "duration": "10 Days, 9 Nights",
+    "rating": 4.9,
+    "reviewsCount": 103,
+    "tags": [
+      "Beach Resort",
+      "Active",
+      "Hiking",
+      "Group Tour",
+      "Free Cancellation"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip premium economy included",
+      "accommodation": "Premium Overwater Bungalow with Lagoon Access",
+      "activities": [
+        "Scuba Diving Certification Course",
+        "Jet Ski Coast Tour",
+        "Beachfront Spa Day"
+      ],
+      "meals": "Breakfast Included Daily"
+    }
+  },
+  {
+    "id": "bundle-008",
+    "title": "Cape Town Escape: Canvas Safari Lodge with",
+    "destination": "Cape Town, South Africa",
+    "type": "Safari Experience",
+    "price": 1816,
+    "duration": "3 Days, 2 Nights",
+    "rating": 4.9,
+    "reviewsCount": 116,
+    "tags": [
+      "Safari Experience",
+      "Luxury",
+      "Beachfront",
+      "Romantic",
+      "Free Wifi"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "First-class round-trip flights included",
+      "accommodation": "Luxury Canvas Safari Lodge with Private Deck",
+      "activities": [
+        "Balloon Safari Over Savannah",
+        "Cheetah Conservation Visit",
+        "Elephant Sanctuary Tour"
+      ],
+      "meals": "Half-Board (Breakfast & Dinner)"
+    }
+  },
+  {
+    "id": "bundle-009",
+    "title": "Maldives Escape: Mountain-View Chalet & Spa",
+    "destination": "Maldives, Maldives",
+    "type": "Mountain Adventure",
+    "price": 993,
+    "duration": "4 Days, 3 Nights",
+    "rating": 4.3,
+    "reviewsCount": 129,
+    "tags": [
+      "Mountain Adventure",
+      "Adventure",
+      "Guided Tour",
+      "National Park",
+      "Eco-Friendly"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + airport transfer",
+      "accommodation": "Charming Mountain-View Chalet & Spa",
+      "activities": [
+        "Guided Glacier Summit Hike",
+        "Hot Springs Soaking Session",
+        "Mountain Bike Rental"
+      ],
+      "meals": "Gourmet Breakfast & Free Drinks"
+    }
+  },
+  {
+    "id": "bundle-010",
+    "title": "Banff Escape: Overwater Lagoon Villa",
+    "destination": "Banff, Canada",
+    "type": "Villa + Flights",
+    "price": 1670,
+    "duration": "5 Days, 4 Nights",
+    "rating": 4.4,
+    "reviewsCount": 142,
+    "tags": [
+      "Villa + Flights",
+      "All-Inclusive",
+      "Family Friendly",
+      "Spa Access",
+      "Pool"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip flights included (1 layover)",
+      "accommodation": "Secluded Overwater Lagoon Villa",
+      "activities": [
+        "Helicopter Island Tour",
+        "Couples Spa Ritual",
+        "Gourmet Dinner by Chef"
+      ],
+      "meals": "Fully Catered Private Chef Included"
+    }
+  },
+  {
+    "id": "bundle-011",
+    "title": "Kyoto Escape: Studio Apartment in the",
+    "destination": "Kyoto, Japan",
+    "type": "City Getaway",
+    "price": 897,
+    "duration": "6 Days, 5 Nights",
+    "rating": 4.5,
+    "reviewsCount": 155,
+    "tags": [
+      "City Getaway",
+      "Culture",
+      "Foodie",
+      "Local Guide",
+      "City Center"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + VIP lounge access",
+      "accommodation": "Designer Studio Apartment in the Art District",
+      "activities": [
+        "Double-Decker Hop-On Bus Ticket",
+        "River Sunset Dinner Cruise",
+        "Rooftop Bar Tasting Tour"
+      ],
+      "meals": "Breakfast & Lunch Included"
+    }
+  },
+  {
+    "id": "bundle-012",
+    "title": "Costa Rica Escape: Bungalow at 5-Star Resort",
+    "destination": "Costa Rica, Costa Rica",
+    "type": "Beach Resort",
+    "price": 1424,
+    "duration": "7 Days, 6 Nights",
+    "rating": 4.6,
+    "reviewsCount": 168,
+    "tags": [
+      "Beach Resort",
+      "Wellness",
+      "Yoga Retreat",
+      "All-Inclusive",
+      "Relaxation"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip economy flight included",
+      "accommodation": "Oceanfront Bungalow at 5-Star Resort",
+      "activities": [
+        "Guided Coral Reef Snorkeling",
+        "Sunset Catamaran Sailing",
+        "Paddleboarding Session"
+      ],
+      "meals": "All-Inclusive (Meals & Drinks)"
+    }
+  },
+  {
+    "id": "bundle-013",
+    "title": "Queenstown Escape: Eco-Wilderness Lodge Camp",
+    "destination": "Queenstown, New Zealand",
+    "type": "Safari Experience",
+    "price": 1951,
+    "duration": "8 Days, 7 Nights",
+    "rating": 4.6,
+    "reviewsCount": 181,
+    "tags": [
+      "Safari Experience",
+      "Nature",
+      "Wildlife",
+      "Safari",
+      "Camera Friendly"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip premium economy included",
+      "accommodation": "Five-Star Eco-Wilderness Lodge Camp",
+      "activities": [
+        "Private Wildlife Tracker Tour",
+        "River Boat Crocodile Cruise",
+        "Local Tribal Heritage Visit"
+      ],
+      "meals": "Breakfast Included Daily"
+    }
+  },
+  {
+    "id": "bundle-014",
+    "title": "Tulum Escape: Forest Cabin with Outdoor",
+    "destination": "Tulum, Mexico",
+    "type": "Mountain Adventure",
+    "price": 1128,
+    "duration": "9 Days, 8 Nights",
+    "rating": 4.7,
+    "reviewsCount": 194,
+    "tags": [
+      "Mountain Adventure",
+      "Scenic Views",
+      "Infinity Pool",
+      "Romantic",
+      "Highly Rated"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "First-class round-trip flights included",
+      "accommodation": "Luxury Forest Cabin with Outdoor Sauna",
+      "activities": [
+        "Snowboarding/Ski Pass Day",
+        "Private Wilderness Trek",
+        "Northern Lights Night Safari"
+      ],
+      "meals": "Half-Board (Breakfast & Dinner)"
+    }
+  },
+  {
+    "id": "bundle-015",
+    "title": "Kyoto Escape: Mountain Chalet with Private",
+    "destination": "Kyoto, Japan",
+    "type": "Villa + Flights",
+    "price": 1805,
+    "duration": "10 Days, 9 Nights",
+    "rating": 4.8,
+    "reviewsCount": 207,
+    "tags": [
+      "Villa + Flights",
+      "Active",
+      "Hiking",
+      "Group Tour",
+      "Free Cancellation"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + airport transfer",
+      "accommodation": "Premium Mountain Chalet with Private Hot Tub",
+      "activities": [
+        "Private Sunset Yacht Cruise",
+        "Wine Tasting Tour",
+        "Local Cooking Class"
+      ],
+      "meals": "Gourmet Breakfast & Free Drinks"
+    }
+  },
+  {
+    "id": "bundle-016",
+    "title": "Petra Escape: City Center Penthouse",
+    "destination": "Petra, Jordan",
+    "type": "City Getaway",
+    "price": 1032,
+    "duration": "3 Days, 2 Nights",
+    "rating": 4.9,
+    "reviewsCount": 220,
+    "tags": [
+      "City Getaway",
+      "Luxury",
+      "Beachfront",
+      "Romantic",
+      "Free Wifi"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip flights included (1 layover)",
+      "accommodation": "Boutique City Center Penthouse",
+      "activities": [
+        "Private Historical Landmarks Walk",
+        "Sake & Culinary Food Tour",
+        "Broadway-Style Show Tickets"
+      ],
+      "meals": "Fully Catered Private Chef Included"
+    }
+  },
+  {
+    "id": "bundle-017",
+    "title": "Cusco Escape: Beachfront Suite with Private",
+    "destination": "Cusco, Peru",
+    "type": "Beach Resort",
+    "price": 1559,
+    "duration": "4 Days, 3 Nights",
+    "rating": 5,
+    "reviewsCount": 233,
+    "tags": [
+      "Beach Resort",
+      "Adventure",
+      "Guided Tour",
+      "National Park",
+      "Eco-Friendly"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1439066615861-d1af74d74000?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + VIP lounge access",
+      "accommodation": "Luxury Beachfront Suite with Private Plunge Pool",
+      "activities": [
+        "Dolphin Watching Cruise",
+        "Private Island Picnic",
+        "Kayaking Through Mangroves"
+      ],
+      "meals": "Breakfast & Lunch Included"
+    }
+  },
+  {
+    "id": "bundle-018",
+    "title": "Phuket Escape: Bush Suite with Watering",
+    "destination": "Phuket, Thailand",
+    "type": "Safari Experience",
+    "price": 2086,
+    "duration": "5 Days, 4 Nights",
+    "rating": 4.3,
+    "reviewsCount": 246,
+    "tags": [
+      "Safari Experience",
+      "All-Inclusive",
+      "Family Friendly",
+      "Spa Access",
+      "Pool"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1549488344-1f9b8d2bd1f3?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip economy flight included",
+      "accommodation": "Safari Bush Suite with Watering Hole View",
+      "activities": [
+        "Sunrise & Sunset Open-Jeep Game Drives",
+        "Bush Walk Safari",
+        "Stargazing Astronomy Session"
+      ],
+      "meals": "All-Inclusive (Meals & Drinks)"
+    }
+  },
+  {
+    "id": "bundle-019",
+    "title": "Paris Escape: Glamping Dome with Glass",
+    "destination": "Paris, France",
+    "type": "Mountain Adventure",
+    "price": 1263,
+    "duration": "6 Days, 5 Nights",
+    "rating": 4.4,
+    "reviewsCount": 259,
+    "tags": [
+      "Mountain Adventure",
+      "Culture",
+      "Foodie",
+      "Local Guide",
+      "City Center"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip premium economy included",
+      "accommodation": "Modern Glamping Dome with Glass Skylight",
+      "activities": [
+        "Helicopter Mountain Landing",
+        "Alpine Photography Tour",
+        "Canyoning Guided Adventure"
+      ],
+      "meals": "Breakfast Included Daily"
+    }
+  },
+  {
+    "id": "bundle-020",
+    "title": "Barcelona Escape: 5-Star Cliffside Villa with",
+    "destination": "Barcelona, Spain",
+    "type": "Villa + Flights",
+    "price": 1940,
+    "duration": "7 Days, 6 Nights",
+    "rating": 4.5,
+    "reviewsCount": 272,
+    "tags": [
+      "Villa + Flights",
+      "Wellness",
+      "Yoga Retreat",
+      "All-Inclusive",
+      "Relaxation"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "First-class round-trip flights included",
+      "accommodation": "Private 5-Star Cliffside Villa with Infinity Pool",
+      "activities": [
+        "Infinity Poolside Cabana Reservation",
+        "Private Beach Dinner",
+        "Snorkeling Excursion"
+      ],
+      "meals": "Half-Board (Breakfast & Dinner)"
+    }
+  },
+  {
+    "id": "bundle-021",
+    "title": "Santorini Escape: Luxury Suite Overlooking Skylines",
+    "destination": "Santorini, Greece",
+    "type": "City Getaway",
+    "price": 1167,
+    "duration": "8 Days, 7 Nights",
+    "rating": 4.6,
+    "reviewsCount": 285,
+    "tags": [
+      "City Getaway",
+      "Nature",
+      "Wildlife",
+      "Safari",
+      "Camera Friendly"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + airport transfer",
+      "accommodation": "Modern Luxury Suite Overlooking Skylines",
+      "activities": [
+        "Priority Museum & Art Gallery Entry",
+        "Guided Architecture Tour",
+        "Michelin-Starred Dinner"
+      ],
+      "meals": "Gourmet Breakfast & Free Drinks"
+    }
+  },
+  {
+    "id": "bundle-022",
+    "title": "Kyoto Escape: Beach Pavilion Suite",
+    "destination": "Kyoto, Japan",
+    "type": "Beach Resort",
+    "price": 1694,
+    "duration": "9 Days, 8 Nights",
+    "rating": 4.7,
+    "reviewsCount": 298,
+    "tags": [
+      "Beach Resort",
+      "Scenic Views",
+      "Infinity Pool",
+      "Romantic",
+      "Highly Rated"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1506929562872-bb421503ef21?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip flights included (1 layover)",
+      "accommodation": "Sunset Beach Pavilion Suite",
+      "activities": [
+        "Scuba Diving Certification Course",
+        "Jet Ski Coast Tour",
+        "Beachfront Spa Day"
+      ],
+      "meals": "Fully Catered Private Chef Included"
+    }
+  },
+  {
+    "id": "bundle-023",
+    "title": "Amalfi Coast Escape: Private Game Reserve Villa",
+    "destination": "Amalfi Coast, Italy",
+    "type": "Safari Experience",
+    "price": 2221,
+    "duration": "10 Days, 9 Nights",
+    "rating": 4.7,
+    "reviewsCount": 311,
+    "tags": [
+      "Safari Experience",
+      "Active",
+      "Hiking",
+      "Group Tour",
+      "Free Cancellation"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + VIP lounge access",
+      "accommodation": "Exclusive Private Game Reserve Villa",
+      "activities": [
+        "Balloon Safari Over Savannah",
+        "Cheetah Conservation Visit",
+        "Elephant Sanctuary Tour"
+      ],
+      "meals": "Breakfast & Lunch Included"
+    }
+  },
+  {
+    "id": "bundle-024",
+    "title": "Bali Escape: Eco-Lodge with Panoramic Mountain",
+    "destination": "Bali, Indonesia",
+    "type": "Mountain Adventure",
+    "price": 1398,
+    "duration": "3 Days, 2 Nights",
+    "rating": 4.8,
+    "reviewsCount": 324,
+    "tags": [
+      "Mountain Adventure",
+      "Luxury",
+      "Beachfront",
+      "Romantic",
+      "Free Wifi"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip economy flight included",
+      "accommodation": "Alpine Eco-Lodge with Panoramic Mountain Views",
+      "activities": [
+        "Guided Glacier Summit Hike",
+        "Hot Springs Soaking Session",
+        "Mountain Bike Rental"
+      ],
+      "meals": "All-Inclusive (Meals & Drinks)"
+    }
+  },
+  {
+    "id": "bundle-025",
+    "title": "Swiss Alps Escape: Sunset Ocean-View Villa",
+    "destination": "Swiss Alps, Switzerland",
+    "type": "Villa + Flights",
+    "price": 2075,
+    "duration": "4 Days, 3 Nights",
+    "rating": 4.9,
+    "reviewsCount": 337,
+    "tags": [
+      "Villa + Flights",
+      "Adventure",
+      "Guided Tour",
+      "National Park",
+      "Eco-Friendly"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1540553016722-983e48a2cd10?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip premium economy included",
+      "accommodation": "Luxury Sunset Ocean-View Villa",
+      "activities": [
+        "Helicopter Island Tour",
+        "Couples Spa Ritual",
+        "Gourmet Dinner by Chef"
+      ],
+      "meals": "Breakfast Included Daily"
+    }
+  },
+  {
+    "id": "bundle-026",
+    "title": "Maui Escape: Boutique Hotel Double Room",
+    "destination": "Maui, Hawaii, USA",
+    "type": "City Getaway",
+    "price": 1302,
+    "duration": "5 Days, 4 Nights",
+    "rating": 5,
+    "reviewsCount": 350,
+    "tags": [
+      "City Getaway",
+      "All-Inclusive",
+      "Family Friendly",
+      "Spa Access",
+      "Pool"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "First-class round-trip flights included",
+      "accommodation": "Historic Boutique Hotel Double Room",
+      "activities": [
+        "Double-Decker Hop-On Bus Ticket",
+        "River Sunset Dinner Cruise",
+        "Rooftop Bar Tasting Tour"
+      ],
+      "meals": "Half-Board (Breakfast & Dinner)"
+    }
+  },
+  {
+    "id": "bundle-027",
+    "title": "Reykjavik Escape: Overwater Bungalow with Lagoon",
+    "destination": "Reykjavik, Iceland",
+    "type": "Beach Resort",
+    "price": 1829,
+    "duration": "6 Days, 5 Nights",
+    "rating": 4.4,
+    "reviewsCount": 363,
+    "tags": [
+      "Beach Resort",
+      "Culture",
+      "Foodie",
+      "Local Guide",
+      "City Center"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + airport transfer",
+      "accommodation": "Premium Overwater Bungalow with Lagoon Access",
+      "activities": [
+        "Guided Coral Reef Snorkeling",
+        "Sunset Catamaran Sailing",
+        "Paddleboarding Session"
+      ],
+      "meals": "Gourmet Breakfast & Free Drinks"
+    }
+  },
+  {
+    "id": "bundle-028",
+    "title": "Cape Town Escape: Canvas Safari Lodge with",
+    "destination": "Cape Town, South Africa",
+    "type": "Safari Experience",
+    "price": 2356,
+    "duration": "7 Days, 6 Nights",
+    "rating": 4.4,
+    "reviewsCount": 376,
+    "tags": [
+      "Safari Experience",
+      "Wellness",
+      "Yoga Retreat",
+      "All-Inclusive",
+      "Relaxation"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip flights included (1 layover)",
+      "accommodation": "Luxury Canvas Safari Lodge with Private Deck",
+      "activities": [
+        "Private Wildlife Tracker Tour",
+        "River Boat Crocodile Cruise",
+        "Local Tribal Heritage Visit"
+      ],
+      "meals": "Fully Catered Private Chef Included"
+    }
+  },
+  {
+    "id": "bundle-029",
+    "title": "Maldives Escape: Mountain-View Chalet & Spa",
+    "destination": "Maldives, Maldives",
+    "type": "Mountain Adventure",
+    "price": 1533,
+    "duration": "8 Days, 7 Nights",
+    "rating": 4.5,
+    "reviewsCount": 389,
+    "tags": [
+      "Mountain Adventure",
+      "Nature",
+      "Wildlife",
+      "Safari",
+      "Camera Friendly"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + VIP lounge access",
+      "accommodation": "Charming Mountain-View Chalet & Spa",
+      "activities": [
+        "Snowboarding/Ski Pass Day",
+        "Private Wilderness Trek",
+        "Northern Lights Night Safari"
+      ],
+      "meals": "Breakfast & Lunch Included"
+    }
+  },
+  {
+    "id": "bundle-030",
+    "title": "Banff Escape: Overwater Lagoon Villa",
+    "destination": "Banff, Canada",
+    "type": "Villa + Flights",
+    "price": 2210,
+    "duration": "9 Days, 8 Nights",
+    "rating": 4.6,
+    "reviewsCount": 402,
+    "tags": [
+      "Villa + Flights",
+      "Scenic Views",
+      "Infinity Pool",
+      "Romantic",
+      "Highly Rated"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip economy flight included",
+      "accommodation": "Secluded Overwater Lagoon Villa",
+      "activities": [
+        "Private Sunset Yacht Cruise",
+        "Wine Tasting Tour",
+        "Local Cooking Class"
+      ],
+      "meals": "All-Inclusive (Meals & Drinks)"
+    }
+  },
+  {
+    "id": "bundle-031",
+    "title": "Kyoto Escape: Studio Apartment in the",
+    "destination": "Kyoto, Japan",
+    "type": "City Getaway",
+    "price": 1437,
+    "duration": "10 Days, 9 Nights",
+    "rating": 4.7,
+    "reviewsCount": 415,
+    "tags": [
+      "City Getaway",
+      "Active",
+      "Hiking",
+      "Group Tour",
+      "Free Cancellation"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip premium economy included",
+      "accommodation": "Designer Studio Apartment in the Art District",
+      "activities": [
+        "Private Historical Landmarks Walk",
+        "Sake & Culinary Food Tour",
+        "Broadway-Style Show Tickets"
+      ],
+      "meals": "Breakfast Included Daily"
+    }
+  },
+  {
+    "id": "bundle-032",
+    "title": "Costa Rica Escape: Bungalow at 5-Star Resort",
+    "destination": "Costa Rica, Costa Rica",
+    "type": "Beach Resort",
+    "price": 1964,
+    "duration": "3 Days, 2 Nights",
+    "rating": 4.8,
+    "reviewsCount": 428,
+    "tags": [
+      "Beach Resort",
+      "Luxury",
+      "Beachfront",
+      "Romantic",
+      "Free Wifi"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "First-class round-trip flights included",
+      "accommodation": "Oceanfront Bungalow at 5-Star Resort",
+      "activities": [
+        "Dolphin Watching Cruise",
+        "Private Island Picnic",
+        "Kayaking Through Mangroves"
+      ],
+      "meals": "Half-Board (Breakfast & Dinner)"
+    }
+  },
+  {
+    "id": "bundle-033",
+    "title": "Queenstown Escape: Eco-Wilderness Lodge Camp",
+    "destination": "Queenstown, New Zealand",
+    "type": "Safari Experience",
+    "price": 2491,
+    "duration": "4 Days, 3 Nights",
+    "rating": 4.8,
+    "reviewsCount": 441,
+    "tags": [
+      "Safari Experience",
+      "Adventure",
+      "Guided Tour",
+      "National Park",
+      "Eco-Friendly"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + airport transfer",
+      "accommodation": "Five-Star Eco-Wilderness Lodge Camp",
+      "activities": [
+        "Sunrise & Sunset Open-Jeep Game Drives",
+        "Bush Walk Safari",
+        "Stargazing Astronomy Session"
+      ],
+      "meals": "Gourmet Breakfast & Free Drinks"
+    }
+  },
+  {
+    "id": "bundle-034",
+    "title": "Tulum Escape: Forest Cabin with Outdoor",
+    "destination": "Tulum, Mexico",
+    "type": "Mountain Adventure",
+    "price": 1668,
+    "duration": "5 Days, 4 Nights",
+    "rating": 4.9,
+    "reviewsCount": 454,
+    "tags": [
+      "Mountain Adventure",
+      "All-Inclusive",
+      "Family Friendly",
+      "Spa Access",
+      "Pool"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip flights included (1 layover)",
+      "accommodation": "Luxury Forest Cabin with Outdoor Sauna",
+      "activities": [
+        "Helicopter Mountain Landing",
+        "Alpine Photography Tour",
+        "Canyoning Guided Adventure"
+      ],
+      "meals": "Fully Catered Private Chef Included"
+    }
+  },
+  {
+    "id": "bundle-035",
+    "title": "Kyoto Escape: Mountain Chalet with Private",
+    "destination": "Kyoto, Japan",
+    "type": "Villa + Flights",
+    "price": 2345,
+    "duration": "6 Days, 5 Nights",
+    "rating": 4.3,
+    "reviewsCount": 17,
+    "tags": [
+      "Villa + Flights",
+      "Culture",
+      "Foodie",
+      "Local Guide",
+      "City Center"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + VIP lounge access",
+      "accommodation": "Premium Mountain Chalet with Private Hot Tub",
+      "activities": [
+        "Infinity Poolside Cabana Reservation",
+        "Private Beach Dinner",
+        "Snorkeling Excursion"
+      ],
+      "meals": "Breakfast & Lunch Included"
+    }
+  },
+  {
+    "id": "bundle-036",
+    "title": "Petra Escape: City Center Penthouse",
+    "destination": "Petra, Jordan",
+    "type": "City Getaway",
+    "price": 1572,
+    "duration": "7 Days, 6 Nights",
+    "rating": 4.4,
+    "reviewsCount": 30,
+    "tags": [
+      "City Getaway",
+      "Wellness",
+      "Yoga Retreat",
+      "All-Inclusive",
+      "Relaxation"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip economy flight included",
+      "accommodation": "Boutique City Center Penthouse",
+      "activities": [
+        "Priority Museum & Art Gallery Entry",
+        "Guided Architecture Tour",
+        "Michelin-Starred Dinner"
+      ],
+      "meals": "All-Inclusive (Meals & Drinks)"
+    }
+  },
+  {
+    "id": "bundle-037",
+    "title": "Cusco Escape: Beachfront Suite with Private",
+    "destination": "Cusco, Peru",
+    "type": "Beach Resort",
+    "price": 2099,
+    "duration": "8 Days, 7 Nights",
+    "rating": 4.5,
+    "reviewsCount": 43,
+    "tags": [
+      "Beach Resort",
+      "Nature",
+      "Wildlife",
+      "Safari",
+      "Camera Friendly"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1439066615861-d1af74d74000?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip premium economy included",
+      "accommodation": "Luxury Beachfront Suite with Private Plunge Pool",
+      "activities": [
+        "Scuba Diving Certification Course",
+        "Jet Ski Coast Tour",
+        "Beachfront Spa Day"
+      ],
+      "meals": "Breakfast Included Daily"
+    }
+  },
+  {
+    "id": "bundle-038",
+    "title": "Phuket Escape: Bush Suite with Watering",
+    "destination": "Phuket, Thailand",
+    "type": "Safari Experience",
+    "price": 2626,
+    "duration": "9 Days, 8 Nights",
+    "rating": 4.5,
+    "reviewsCount": 56,
+    "tags": [
+      "Safari Experience",
+      "Scenic Views",
+      "Infinity Pool",
+      "Romantic",
+      "Highly Rated"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1549488344-1f9b8d2bd1f3?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "First-class round-trip flights included",
+      "accommodation": "Safari Bush Suite with Watering Hole View",
+      "activities": [
+        "Balloon Safari Over Savannah",
+        "Cheetah Conservation Visit",
+        "Elephant Sanctuary Tour"
+      ],
+      "meals": "Half-Board (Breakfast & Dinner)"
+    }
+  },
+  {
+    "id": "bundle-039",
+    "title": "Paris Escape: Glamping Dome with Glass",
+    "destination": "Paris, France",
+    "type": "Mountain Adventure",
+    "price": 1803,
+    "duration": "10 Days, 9 Nights",
+    "rating": 4.6,
+    "reviewsCount": 69,
+    "tags": [
+      "Mountain Adventure",
+      "Active",
+      "Hiking",
+      "Group Tour",
+      "Free Cancellation"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + airport transfer",
+      "accommodation": "Modern Glamping Dome with Glass Skylight",
+      "activities": [
+        "Guided Glacier Summit Hike",
+        "Hot Springs Soaking Session",
+        "Mountain Bike Rental"
+      ],
+      "meals": "Gourmet Breakfast & Free Drinks"
+    }
+  },
+  {
+    "id": "bundle-040",
+    "title": "Barcelona Escape: 5-Star Cliffside Villa with",
+    "destination": "Barcelona, Spain",
+    "type": "Villa + Flights",
+    "price": 2480,
+    "duration": "3 Days, 2 Nights",
+    "rating": 4.7,
+    "reviewsCount": 82,
+    "tags": [
+      "Villa + Flights",
+      "Luxury",
+      "Beachfront",
+      "Romantic",
+      "Free Wifi"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip flights included (1 layover)",
+      "accommodation": "Private 5-Star Cliffside Villa with Infinity Pool",
+      "activities": [
+        "Helicopter Island Tour",
+        "Couples Spa Ritual",
+        "Gourmet Dinner by Chef"
+      ],
+      "meals": "Fully Catered Private Chef Included"
+    }
+  },
+  {
+    "id": "bundle-041",
+    "title": "Santorini Escape: Luxury Suite Overlooking Skylines",
+    "destination": "Santorini, Greece",
+    "type": "City Getaway",
+    "price": 1707,
+    "duration": "4 Days, 3 Nights",
+    "rating": 4.8,
+    "reviewsCount": 95,
+    "tags": [
+      "City Getaway",
+      "Adventure",
+      "Guided Tour",
+      "National Park",
+      "Eco-Friendly"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + VIP lounge access",
+      "accommodation": "Modern Luxury Suite Overlooking Skylines",
+      "activities": [
+        "Double-Decker Hop-On Bus Ticket",
+        "River Sunset Dinner Cruise",
+        "Rooftop Bar Tasting Tour"
+      ],
+      "meals": "Breakfast & Lunch Included"
+    }
+  },
+  {
+    "id": "bundle-042",
+    "title": "Kyoto Escape: Beach Pavilion Suite",
+    "destination": "Kyoto, Japan",
+    "type": "Beach Resort",
+    "price": 2234,
+    "duration": "5 Days, 4 Nights",
+    "rating": 4.9,
+    "reviewsCount": 108,
+    "tags": [
+      "Beach Resort",
+      "All-Inclusive",
+      "Family Friendly",
+      "Spa Access",
+      "Pool"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1506929562872-bb421503ef21?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip economy flight included",
+      "accommodation": "Sunset Beach Pavilion Suite",
+      "activities": [
+        "Guided Coral Reef Snorkeling",
+        "Sunset Catamaran Sailing",
+        "Paddleboarding Session"
+      ],
+      "meals": "All-Inclusive (Meals & Drinks)"
+    }
+  },
+  {
+    "id": "bundle-043",
+    "title": "Amalfi Coast Escape: Private Game Reserve Villa",
+    "destination": "Amalfi Coast, Italy",
+    "type": "Safari Experience",
+    "price": 2761,
+    "duration": "6 Days, 5 Nights",
+    "rating": 4.9,
+    "reviewsCount": 121,
+    "tags": [
+      "Safari Experience",
+      "Culture",
+      "Foodie",
+      "Local Guide",
+      "City Center"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip premium economy included",
+      "accommodation": "Exclusive Private Game Reserve Villa",
+      "activities": [
+        "Private Wildlife Tracker Tour",
+        "River Boat Crocodile Cruise",
+        "Local Tribal Heritage Visit"
+      ],
+      "meals": "Breakfast Included Daily"
+    }
+  },
+  {
+    "id": "bundle-044",
+    "title": "Bali Escape: Eco-Lodge with Panoramic Mountain",
+    "destination": "Bali, Indonesia",
+    "type": "Mountain Adventure",
+    "price": 1938,
+    "duration": "7 Days, 6 Nights",
+    "rating": 4.3,
+    "reviewsCount": 134,
+    "tags": [
+      "Mountain Adventure",
+      "Wellness",
+      "Yoga Retreat",
+      "All-Inclusive",
+      "Relaxation"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "First-class round-trip flights included",
+      "accommodation": "Alpine Eco-Lodge with Panoramic Mountain Views",
+      "activities": [
+        "Snowboarding/Ski Pass Day",
+        "Private Wilderness Trek",
+        "Northern Lights Night Safari"
+      ],
+      "meals": "Half-Board (Breakfast & Dinner)"
+    }
+  },
+  {
+    "id": "bundle-045",
+    "title": "Swiss Alps Escape: Sunset Ocean-View Villa",
+    "destination": "Swiss Alps, Switzerland",
+    "type": "Villa + Flights",
+    "price": 2615,
+    "duration": "8 Days, 7 Nights",
+    "rating": 4.4,
+    "reviewsCount": 147,
+    "tags": [
+      "Villa + Flights",
+      "Nature",
+      "Wildlife",
+      "Safari",
+      "Camera Friendly"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1540553016722-983e48a2cd10?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + airport transfer",
+      "accommodation": "Luxury Sunset Ocean-View Villa",
+      "activities": [
+        "Private Sunset Yacht Cruise",
+        "Wine Tasting Tour",
+        "Local Cooking Class"
+      ],
+      "meals": "Gourmet Breakfast & Free Drinks"
+    }
+  },
+  {
+    "id": "bundle-046",
+    "title": "Maui Escape: Boutique Hotel Double Room",
+    "destination": "Maui, Hawaii, USA",
+    "type": "City Getaway",
+    "price": 1842,
+    "duration": "9 Days, 8 Nights",
+    "rating": 4.5,
+    "reviewsCount": 160,
+    "tags": [
+      "City Getaway",
+      "Scenic Views",
+      "Infinity Pool",
+      "Romantic",
+      "Highly Rated"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip flights included (1 layover)",
+      "accommodation": "Historic Boutique Hotel Double Room",
+      "activities": [
+        "Private Historical Landmarks Walk",
+        "Sake & Culinary Food Tour",
+        "Broadway-Style Show Tickets"
+      ],
+      "meals": "Fully Catered Private Chef Included"
+    }
+  },
+  {
+    "id": "bundle-047",
+    "title": "Reykjavik Escape: Overwater Bungalow with Lagoon",
+    "destination": "Reykjavik, Iceland",
+    "type": "Beach Resort",
+    "price": 2369,
+    "duration": "10 Days, 9 Nights",
+    "rating": 4.6,
+    "reviewsCount": 173,
+    "tags": [
+      "Beach Resort",
+      "Active",
+      "Hiking",
+      "Group Tour",
+      "Free Cancellation"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + VIP lounge access",
+      "accommodation": "Premium Overwater Bungalow with Lagoon Access",
+      "activities": [
+        "Dolphin Watching Cruise",
+        "Private Island Picnic",
+        "Kayaking Through Mangroves"
+      ],
+      "meals": "Breakfast & Lunch Included"
+    }
+  },
+  {
+    "id": "bundle-048",
+    "title": "Cape Town Escape: Canvas Safari Lodge with",
+    "destination": "Cape Town, South Africa",
+    "type": "Safari Experience",
+    "price": 2896,
+    "duration": "3 Days, 2 Nights",
+    "rating": 4.6,
+    "reviewsCount": 186,
+    "tags": [
+      "Safari Experience",
+      "Luxury",
+      "Beachfront",
+      "Romantic",
+      "Free Wifi"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip economy flight included",
+      "accommodation": "Luxury Canvas Safari Lodge with Private Deck",
+      "activities": [
+        "Sunrise & Sunset Open-Jeep Game Drives",
+        "Bush Walk Safari",
+        "Stargazing Astronomy Session"
+      ],
+      "meals": "All-Inclusive (Meals & Drinks)"
+    }
+  },
+  {
+    "id": "bundle-049",
+    "title": "Maldives Escape: Mountain-View Chalet & Spa",
+    "destination": "Maldives, Maldives",
+    "type": "Mountain Adventure",
+    "price": 2073,
+    "duration": "4 Days, 3 Nights",
+    "rating": 4.7,
+    "reviewsCount": 199,
+    "tags": [
+      "Mountain Adventure",
+      "Adventure",
+      "Guided Tour",
+      "National Park",
+      "Eco-Friendly"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip premium economy included",
+      "accommodation": "Charming Mountain-View Chalet & Spa",
+      "activities": [
+        "Helicopter Mountain Landing",
+        "Alpine Photography Tour",
+        "Canyoning Guided Adventure"
+      ],
+      "meals": "Breakfast Included Daily"
+    }
+  },
+  {
+    "id": "bundle-050",
+    "title": "Banff Escape: Overwater Lagoon Villa",
+    "destination": "Banff, Canada",
+    "type": "Villa + Flights",
+    "price": 2750,
+    "duration": "5 Days, 4 Nights",
+    "rating": 4.8,
+    "reviewsCount": 212,
+    "tags": [
+      "Villa + Flights",
+      "All-Inclusive",
+      "Family Friendly",
+      "Spa Access",
+      "Pool"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "First-class round-trip flights included",
+      "accommodation": "Secluded Overwater Lagoon Villa",
+      "activities": [
+        "Infinity Poolside Cabana Reservation",
+        "Private Beach Dinner",
+        "Snorkeling Excursion"
+      ],
+      "meals": "Half-Board (Breakfast & Dinner)"
+    }
+  },
+  {
+    "id": "bundle-051",
+    "title": "Kyoto Escape: Studio Apartment in the",
+    "destination": "Kyoto, Japan",
+    "type": "City Getaway",
+    "price": 1977,
+    "duration": "6 Days, 5 Nights",
+    "rating": 4.9,
+    "reviewsCount": 225,
+    "tags": [
+      "City Getaway",
+      "Culture",
+      "Foodie",
+      "Local Guide",
+      "City Center"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + airport transfer",
+      "accommodation": "Designer Studio Apartment in the Art District",
+      "activities": [
+        "Priority Museum & Art Gallery Entry",
+        "Guided Architecture Tour",
+        "Michelin-Starred Dinner"
+      ],
+      "meals": "Gourmet Breakfast & Free Drinks"
+    }
+  },
+  {
+    "id": "bundle-052",
+    "title": "Costa Rica Escape: Bungalow at 5-Star Resort",
+    "destination": "Costa Rica, Costa Rica",
+    "type": "Beach Resort",
+    "price": 2504,
+    "duration": "7 Days, 6 Nights",
+    "rating": 5,
+    "reviewsCount": 238,
+    "tags": [
+      "Beach Resort",
+      "Wellness",
+      "Yoga Retreat",
+      "All-Inclusive",
+      "Relaxation"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip flights included (1 layover)",
+      "accommodation": "Oceanfront Bungalow at 5-Star Resort",
+      "activities": [
+        "Scuba Diving Certification Course",
+        "Jet Ski Coast Tour",
+        "Beachfront Spa Day"
+      ],
+      "meals": "Fully Catered Private Chef Included"
+    }
+  },
+  {
+    "id": "bundle-053",
+    "title": "Queenstown Escape: Eco-Wilderness Lodge Camp",
+    "destination": "Queenstown, New Zealand",
+    "type": "Safari Experience",
+    "price": 3031,
+    "duration": "8 Days, 7 Nights",
+    "rating": 4.3,
+    "reviewsCount": 251,
+    "tags": [
+      "Safari Experience",
+      "Nature",
+      "Wildlife",
+      "Safari",
+      "Camera Friendly"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + VIP lounge access",
+      "accommodation": "Five-Star Eco-Wilderness Lodge Camp",
+      "activities": [
+        "Balloon Safari Over Savannah",
+        "Cheetah Conservation Visit",
+        "Elephant Sanctuary Tour"
+      ],
+      "meals": "Breakfast & Lunch Included"
+    }
+  },
+  {
+    "id": "bundle-054",
+    "title": "Tulum Escape: Forest Cabin with Outdoor",
+    "destination": "Tulum, Mexico",
+    "type": "Mountain Adventure",
+    "price": 2208,
+    "duration": "9 Days, 8 Nights",
+    "rating": 4.4,
+    "reviewsCount": 264,
+    "tags": [
+      "Mountain Adventure",
+      "Scenic Views",
+      "Infinity Pool",
+      "Romantic",
+      "Highly Rated"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip economy flight included",
+      "accommodation": "Luxury Forest Cabin with Outdoor Sauna",
+      "activities": [
+        "Guided Glacier Summit Hike",
+        "Hot Springs Soaking Session",
+        "Mountain Bike Rental"
+      ],
+      "meals": "All-Inclusive (Meals & Drinks)"
+    }
+  },
+  {
+    "id": "bundle-055",
+    "title": "Kyoto Escape: Mountain Chalet with Private",
+    "destination": "Kyoto, Japan",
+    "type": "Villa + Flights",
+    "price": 2885,
+    "duration": "10 Days, 9 Nights",
+    "rating": 4.5,
+    "reviewsCount": 277,
+    "tags": [
+      "Villa + Flights",
+      "Active",
+      "Hiking",
+      "Group Tour",
+      "Free Cancellation"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip premium economy included",
+      "accommodation": "Premium Mountain Chalet with Private Hot Tub",
+      "activities": [
+        "Helicopter Island Tour",
+        "Couples Spa Ritual",
+        "Gourmet Dinner by Chef"
+      ],
+      "meals": "Breakfast Included Daily"
+    }
+  },
+  {
+    "id": "bundle-056",
+    "title": "Petra Escape: City Center Penthouse",
+    "destination": "Petra, Jordan",
+    "type": "City Getaway",
+    "price": 612,
+    "duration": "3 Days, 2 Nights",
+    "rating": 4.6,
+    "reviewsCount": 290,
+    "tags": [
+      "City Getaway",
+      "Luxury",
+      "Beachfront",
+      "Romantic",
+      "Free Wifi"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "First-class round-trip flights included",
+      "accommodation": "Boutique City Center Penthouse",
+      "activities": [
+        "Double-Decker Hop-On Bus Ticket",
+        "River Sunset Dinner Cruise",
+        "Rooftop Bar Tasting Tour"
+      ],
+      "meals": "Half-Board (Breakfast & Dinner)"
+    }
+  },
+  {
+    "id": "bundle-057",
+    "title": "Cusco Escape: Beachfront Suite with Private",
+    "destination": "Cusco, Peru",
+    "type": "Beach Resort",
+    "price": 1139,
+    "duration": "4 Days, 3 Nights",
+    "rating": 4.7,
+    "reviewsCount": 303,
+    "tags": [
+      "Beach Resort",
+      "Adventure",
+      "Guided Tour",
+      "National Park",
+      "Eco-Friendly"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1439066615861-d1af74d74000?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + airport transfer",
+      "accommodation": "Luxury Beachfront Suite with Private Plunge Pool",
+      "activities": [
+        "Guided Coral Reef Snorkeling",
+        "Sunset Catamaran Sailing",
+        "Paddleboarding Session"
+      ],
+      "meals": "Gourmet Breakfast & Free Drinks"
+    }
+  },
+  {
+    "id": "bundle-058",
+    "title": "Phuket Escape: Bush Suite with Watering",
+    "destination": "Phuket, Thailand",
+    "type": "Safari Experience",
+    "price": 1666,
+    "duration": "5 Days, 4 Nights",
+    "rating": 4.7,
+    "reviewsCount": 316,
+    "tags": [
+      "Safari Experience",
+      "All-Inclusive",
+      "Family Friendly",
+      "Spa Access",
+      "Pool"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1549488344-1f9b8d2bd1f3?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip flights included (1 layover)",
+      "accommodation": "Safari Bush Suite with Watering Hole View",
+      "activities": [
+        "Private Wildlife Tracker Tour",
+        "River Boat Crocodile Cruise",
+        "Local Tribal Heritage Visit"
+      ],
+      "meals": "Fully Catered Private Chef Included"
+    }
+  },
+  {
+    "id": "bundle-059",
+    "title": "Paris Escape: Glamping Dome with Glass",
+    "destination": "Paris, France",
+    "type": "Mountain Adventure",
+    "price": 843,
+    "duration": "6 Days, 5 Nights",
+    "rating": 4.8,
+    "reviewsCount": 329,
+    "tags": [
+      "Mountain Adventure",
+      "Culture",
+      "Foodie",
+      "Local Guide",
+      "City Center"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + VIP lounge access",
+      "accommodation": "Modern Glamping Dome with Glass Skylight",
+      "activities": [
+        "Snowboarding/Ski Pass Day",
+        "Private Wilderness Trek",
+        "Northern Lights Night Safari"
+      ],
+      "meals": "Breakfast & Lunch Included"
+    }
+  },
+  {
+    "id": "bundle-060",
+    "title": "Barcelona Escape: 5-Star Cliffside Villa with",
+    "destination": "Barcelona, Spain",
+    "type": "Villa + Flights",
+    "price": 1520,
+    "duration": "7 Days, 6 Nights",
+    "rating": 4.9,
+    "reviewsCount": 342,
+    "tags": [
+      "Villa + Flights",
+      "Wellness",
+      "Yoga Retreat",
+      "All-Inclusive",
+      "Relaxation"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip economy flight included",
+      "accommodation": "Private 5-Star Cliffside Villa with Infinity Pool",
+      "activities": [
+        "Private Sunset Yacht Cruise",
+        "Wine Tasting Tour",
+        "Local Cooking Class"
+      ],
+      "meals": "All-Inclusive (Meals & Drinks)"
+    }
+  },
+  {
+    "id": "bundle-061",
+    "title": "Santorini Escape: Luxury Suite Overlooking Skylines",
+    "destination": "Santorini, Greece",
+    "type": "City Getaway",
+    "price": 747,
+    "duration": "8 Days, 7 Nights",
+    "rating": 5,
+    "reviewsCount": 355,
+    "tags": [
+      "City Getaway",
+      "Nature",
+      "Wildlife",
+      "Safari",
+      "Camera Friendly"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip premium economy included",
+      "accommodation": "Modern Luxury Suite Overlooking Skylines",
+      "activities": [
+        "Private Historical Landmarks Walk",
+        "Sake & Culinary Food Tour",
+        "Broadway-Style Show Tickets"
+      ],
+      "meals": "Breakfast Included Daily"
+    }
+  },
+  {
+    "id": "bundle-062",
+    "title": "Kyoto Escape: Beach Pavilion Suite",
+    "destination": "Kyoto, Japan",
+    "type": "Beach Resort",
+    "price": 1274,
+    "duration": "9 Days, 8 Nights",
+    "rating": 4.4,
+    "reviewsCount": 368,
+    "tags": [
+      "Beach Resort",
+      "Scenic Views",
+      "Infinity Pool",
+      "Romantic",
+      "Highly Rated"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1506929562872-bb421503ef21?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "First-class round-trip flights included",
+      "accommodation": "Sunset Beach Pavilion Suite",
+      "activities": [
+        "Dolphin Watching Cruise",
+        "Private Island Picnic",
+        "Kayaking Through Mangroves"
+      ],
+      "meals": "Half-Board (Breakfast & Dinner)"
+    }
+  },
+  {
+    "id": "bundle-063",
+    "title": "Amalfi Coast Escape: Private Game Reserve Villa",
+    "destination": "Amalfi Coast, Italy",
+    "type": "Safari Experience",
+    "price": 1801,
+    "duration": "10 Days, 9 Nights",
+    "rating": 4.4,
+    "reviewsCount": 381,
+    "tags": [
+      "Safari Experience",
+      "Active",
+      "Hiking",
+      "Group Tour",
+      "Free Cancellation"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + airport transfer",
+      "accommodation": "Exclusive Private Game Reserve Villa",
+      "activities": [
+        "Sunrise & Sunset Open-Jeep Game Drives",
+        "Bush Walk Safari",
+        "Stargazing Astronomy Session"
+      ],
+      "meals": "Gourmet Breakfast & Free Drinks"
+    }
+  },
+  {
+    "id": "bundle-064",
+    "title": "Bali Escape: Eco-Lodge with Panoramic Mountain",
+    "destination": "Bali, Indonesia",
+    "type": "Mountain Adventure",
+    "price": 978,
+    "duration": "3 Days, 2 Nights",
+    "rating": 4.5,
+    "reviewsCount": 394,
+    "tags": [
+      "Mountain Adventure",
+      "Luxury",
+      "Beachfront",
+      "Romantic",
+      "Free Wifi"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip flights included (1 layover)",
+      "accommodation": "Alpine Eco-Lodge with Panoramic Mountain Views",
+      "activities": [
+        "Helicopter Mountain Landing",
+        "Alpine Photography Tour",
+        "Canyoning Guided Adventure"
+      ],
+      "meals": "Fully Catered Private Chef Included"
+    }
+  },
+  {
+    "id": "bundle-065",
+    "title": "Swiss Alps Escape: Sunset Ocean-View Villa",
+    "destination": "Swiss Alps, Switzerland",
+    "type": "Villa + Flights",
+    "price": 1655,
+    "duration": "4 Days, 3 Nights",
+    "rating": 4.6,
+    "reviewsCount": 407,
+    "tags": [
+      "Villa + Flights",
+      "Adventure",
+      "Guided Tour",
+      "National Park",
+      "Eco-Friendly"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1540553016722-983e48a2cd10?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + VIP lounge access",
+      "accommodation": "Luxury Sunset Ocean-View Villa",
+      "activities": [
+        "Infinity Poolside Cabana Reservation",
+        "Private Beach Dinner",
+        "Snorkeling Excursion"
+      ],
+      "meals": "Breakfast & Lunch Included"
+    }
+  },
+  {
+    "id": "bundle-066",
+    "title": "Maui Escape: Boutique Hotel Double Room",
+    "destination": "Maui, Hawaii, USA",
+    "type": "City Getaway",
+    "price": 882,
+    "duration": "5 Days, 4 Nights",
+    "rating": 4.7,
+    "reviewsCount": 420,
+    "tags": [
+      "City Getaway",
+      "All-Inclusive",
+      "Family Friendly",
+      "Spa Access",
+      "Pool"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip economy flight included",
+      "accommodation": "Historic Boutique Hotel Double Room",
+      "activities": [
+        "Priority Museum & Art Gallery Entry",
+        "Guided Architecture Tour",
+        "Michelin-Starred Dinner"
+      ],
+      "meals": "All-Inclusive (Meals & Drinks)"
+    }
+  },
+  {
+    "id": "bundle-067",
+    "title": "Reykjavik Escape: Overwater Bungalow with Lagoon",
+    "destination": "Reykjavik, Iceland",
+    "type": "Beach Resort",
+    "price": 1409,
+    "duration": "6 Days, 5 Nights",
+    "rating": 4.8,
+    "reviewsCount": 433,
+    "tags": [
+      "Beach Resort",
+      "Culture",
+      "Foodie",
+      "Local Guide",
+      "City Center"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip premium economy included",
+      "accommodation": "Premium Overwater Bungalow with Lagoon Access",
+      "activities": [
+        "Scuba Diving Certification Course",
+        "Jet Ski Coast Tour",
+        "Beachfront Spa Day"
+      ],
+      "meals": "Breakfast Included Daily"
+    }
+  },
+  {
+    "id": "bundle-068",
+    "title": "Cape Town Escape: Canvas Safari Lodge with",
+    "destination": "Cape Town, South Africa",
+    "type": "Safari Experience",
+    "price": 1936,
+    "duration": "7 Days, 6 Nights",
+    "rating": 4.8,
+    "reviewsCount": 446,
+    "tags": [
+      "Safari Experience",
+      "Wellness",
+      "Yoga Retreat",
+      "All-Inclusive",
+      "Relaxation"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "First-class round-trip flights included",
+      "accommodation": "Luxury Canvas Safari Lodge with Private Deck",
+      "activities": [
+        "Balloon Safari Over Savannah",
+        "Cheetah Conservation Visit",
+        "Elephant Sanctuary Tour"
+      ],
+      "meals": "Half-Board (Breakfast & Dinner)"
+    }
+  },
+  {
+    "id": "bundle-069",
+    "title": "Maldives Escape: Mountain-View Chalet & Spa",
+    "destination": "Maldives, Maldives",
+    "type": "Mountain Adventure",
+    "price": 1113,
+    "duration": "8 Days, 7 Nights",
+    "rating": 4.9,
+    "reviewsCount": 459,
+    "tags": [
+      "Mountain Adventure",
+      "Nature",
+      "Wildlife",
+      "Safari",
+      "Camera Friendly"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + airport transfer",
+      "accommodation": "Charming Mountain-View Chalet & Spa",
+      "activities": [
+        "Guided Glacier Summit Hike",
+        "Hot Springs Soaking Session",
+        "Mountain Bike Rental"
+      ],
+      "meals": "Gourmet Breakfast & Free Drinks"
+    }
+  },
+  {
+    "id": "bundle-070",
+    "title": "Banff Escape: Overwater Lagoon Villa",
+    "destination": "Banff, Canada",
+    "type": "Villa + Flights",
+    "price": 1790,
+    "duration": "9 Days, 8 Nights",
+    "rating": 4.3,
+    "reviewsCount": 22,
+    "tags": [
+      "Villa + Flights",
+      "Scenic Views",
+      "Infinity Pool",
+      "Romantic",
+      "Highly Rated"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip flights included (1 layover)",
+      "accommodation": "Secluded Overwater Lagoon Villa",
+      "activities": [
+        "Helicopter Island Tour",
+        "Couples Spa Ritual",
+        "Gourmet Dinner by Chef"
+      ],
+      "meals": "Fully Catered Private Chef Included"
+    }
+  },
+  {
+    "id": "bundle-071",
+    "title": "Kyoto Escape: Studio Apartment in the",
+    "destination": "Kyoto, Japan",
+    "type": "City Getaway",
+    "price": 1017,
+    "duration": "10 Days, 9 Nights",
+    "rating": 4.4,
+    "reviewsCount": 35,
+    "tags": [
+      "City Getaway",
+      "Active",
+      "Hiking",
+      "Group Tour",
+      "Free Cancellation"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + VIP lounge access",
+      "accommodation": "Designer Studio Apartment in the Art District",
+      "activities": [
+        "Double-Decker Hop-On Bus Ticket",
+        "River Sunset Dinner Cruise",
+        "Rooftop Bar Tasting Tour"
+      ],
+      "meals": "Breakfast & Lunch Included"
+    }
+  },
+  {
+    "id": "bundle-072",
+    "title": "Costa Rica Escape: Bungalow at 5-Star Resort",
+    "destination": "Costa Rica, Costa Rica",
+    "type": "Beach Resort",
+    "price": 1544,
+    "duration": "3 Days, 2 Nights",
+    "rating": 4.5,
+    "reviewsCount": 48,
+    "tags": [
+      "Beach Resort",
+      "Luxury",
+      "Beachfront",
+      "Romantic",
+      "Free Wifi"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip economy flight included",
+      "accommodation": "Oceanfront Bungalow at 5-Star Resort",
+      "activities": [
+        "Guided Coral Reef Snorkeling",
+        "Sunset Catamaran Sailing",
+        "Paddleboarding Session"
+      ],
+      "meals": "All-Inclusive (Meals & Drinks)"
+    }
+  },
+  {
+    "id": "bundle-073",
+    "title": "Queenstown Escape: Eco-Wilderness Lodge Camp",
+    "destination": "Queenstown, New Zealand",
+    "type": "Safari Experience",
+    "price": 2071,
+    "duration": "4 Days, 3 Nights",
+    "rating": 4.5,
+    "reviewsCount": 61,
+    "tags": [
+      "Safari Experience",
+      "Adventure",
+      "Guided Tour",
+      "National Park",
+      "Eco-Friendly"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip premium economy included",
+      "accommodation": "Five-Star Eco-Wilderness Lodge Camp",
+      "activities": [
+        "Private Wildlife Tracker Tour",
+        "River Boat Crocodile Cruise",
+        "Local Tribal Heritage Visit"
+      ],
+      "meals": "Breakfast Included Daily"
+    }
+  },
+  {
+    "id": "bundle-074",
+    "title": "Tulum Escape: Forest Cabin with Outdoor",
+    "destination": "Tulum, Mexico",
+    "type": "Mountain Adventure",
+    "price": 1248,
+    "duration": "5 Days, 4 Nights",
+    "rating": 4.6,
+    "reviewsCount": 74,
+    "tags": [
+      "Mountain Adventure",
+      "All-Inclusive",
+      "Family Friendly",
+      "Spa Access",
+      "Pool"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "First-class round-trip flights included",
+      "accommodation": "Luxury Forest Cabin with Outdoor Sauna",
+      "activities": [
+        "Snowboarding/Ski Pass Day",
+        "Private Wilderness Trek",
+        "Northern Lights Night Safari"
+      ],
+      "meals": "Half-Board (Breakfast & Dinner)"
+    }
+  },
+  {
+    "id": "bundle-075",
+    "title": "Kyoto Escape: Mountain Chalet with Private",
+    "destination": "Kyoto, Japan",
+    "type": "Villa + Flights",
+    "price": 1925,
+    "duration": "6 Days, 5 Nights",
+    "rating": 4.7,
+    "reviewsCount": 87,
+    "tags": [
+      "Villa + Flights",
+      "Culture",
+      "Foodie",
+      "Local Guide",
+      "City Center"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + airport transfer",
+      "accommodation": "Premium Mountain Chalet with Private Hot Tub",
+      "activities": [
+        "Private Sunset Yacht Cruise",
+        "Wine Tasting Tour",
+        "Local Cooking Class"
+      ],
+      "meals": "Gourmet Breakfast & Free Drinks"
+    }
+  },
+  {
+    "id": "bundle-076",
+    "title": "Petra Escape: City Center Penthouse",
+    "destination": "Petra, Jordan",
+    "type": "City Getaway",
+    "price": 1152,
+    "duration": "7 Days, 6 Nights",
+    "rating": 4.8,
+    "reviewsCount": 100,
+    "tags": [
+      "City Getaway",
+      "Wellness",
+      "Yoga Retreat",
+      "All-Inclusive",
+      "Relaxation"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip flights included (1 layover)",
+      "accommodation": "Boutique City Center Penthouse",
+      "activities": [
+        "Private Historical Landmarks Walk",
+        "Sake & Culinary Food Tour",
+        "Broadway-Style Show Tickets"
+      ],
+      "meals": "Fully Catered Private Chef Included"
+    }
+  },
+  {
+    "id": "bundle-077",
+    "title": "Cusco Escape: Beachfront Suite with Private",
+    "destination": "Cusco, Peru",
+    "type": "Beach Resort",
+    "price": 1679,
+    "duration": "8 Days, 7 Nights",
+    "rating": 4.9,
+    "reviewsCount": 113,
+    "tags": [
+      "Beach Resort",
+      "Nature",
+      "Wildlife",
+      "Safari",
+      "Camera Friendly"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1439066615861-d1af74d74000?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + VIP lounge access",
+      "accommodation": "Luxury Beachfront Suite with Private Plunge Pool",
+      "activities": [
+        "Dolphin Watching Cruise",
+        "Private Island Picnic",
+        "Kayaking Through Mangroves"
+      ],
+      "meals": "Breakfast & Lunch Included"
+    }
+  },
+  {
+    "id": "bundle-078",
+    "title": "Phuket Escape: Bush Suite with Watering",
+    "destination": "Phuket, Thailand",
+    "type": "Safari Experience",
+    "price": 2206,
+    "duration": "9 Days, 8 Nights",
+    "rating": 4.9,
+    "reviewsCount": 126,
+    "tags": [
+      "Safari Experience",
+      "Scenic Views",
+      "Infinity Pool",
+      "Romantic",
+      "Highly Rated"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1549488344-1f9b8d2bd1f3?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip economy flight included",
+      "accommodation": "Safari Bush Suite with Watering Hole View",
+      "activities": [
+        "Sunrise & Sunset Open-Jeep Game Drives",
+        "Bush Walk Safari",
+        "Stargazing Astronomy Session"
+      ],
+      "meals": "All-Inclusive (Meals & Drinks)"
+    }
+  },
+  {
+    "id": "bundle-079",
+    "title": "Paris Escape: Glamping Dome with Glass",
+    "destination": "Paris, France",
+    "type": "Mountain Adventure",
+    "price": 1383,
+    "duration": "10 Days, 9 Nights",
+    "rating": 4.3,
+    "reviewsCount": 139,
+    "tags": [
+      "Mountain Adventure",
+      "Active",
+      "Hiking",
+      "Group Tour",
+      "Free Cancellation"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip premium economy included",
+      "accommodation": "Modern Glamping Dome with Glass Skylight",
+      "activities": [
+        "Helicopter Mountain Landing",
+        "Alpine Photography Tour",
+        "Canyoning Guided Adventure"
+      ],
+      "meals": "Breakfast Included Daily"
+    }
+  },
+  {
+    "id": "bundle-080",
+    "title": "Barcelona Escape: 5-Star Cliffside Villa with",
+    "destination": "Barcelona, Spain",
+    "type": "Villa + Flights",
+    "price": 2060,
+    "duration": "3 Days, 2 Nights",
+    "rating": 4.4,
+    "reviewsCount": 152,
+    "tags": [
+      "Villa + Flights",
+      "Luxury",
+      "Beachfront",
+      "Romantic",
+      "Free Wifi"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "First-class round-trip flights included",
+      "accommodation": "Private 5-Star Cliffside Villa with Infinity Pool",
+      "activities": [
+        "Infinity Poolside Cabana Reservation",
+        "Private Beach Dinner",
+        "Snorkeling Excursion"
+      ],
+      "meals": "Half-Board (Breakfast & Dinner)"
+    }
+  },
+  {
+    "id": "bundle-081",
+    "title": "Santorini Escape: Luxury Suite Overlooking Skylines",
+    "destination": "Santorini, Greece",
+    "type": "City Getaway",
+    "price": 1287,
+    "duration": "4 Days, 3 Nights",
+    "rating": 4.5,
+    "reviewsCount": 165,
+    "tags": [
+      "City Getaway",
+      "Adventure",
+      "Guided Tour",
+      "National Park",
+      "Eco-Friendly"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + airport transfer",
+      "accommodation": "Modern Luxury Suite Overlooking Skylines",
+      "activities": [
+        "Priority Museum & Art Gallery Entry",
+        "Guided Architecture Tour",
+        "Michelin-Starred Dinner"
+      ],
+      "meals": "Gourmet Breakfast & Free Drinks"
+    }
+  },
+  {
+    "id": "bundle-082",
+    "title": "Kyoto Escape: Beach Pavilion Suite",
+    "destination": "Kyoto, Japan",
+    "type": "Beach Resort",
+    "price": 1814,
+    "duration": "5 Days, 4 Nights",
+    "rating": 4.6,
+    "reviewsCount": 178,
+    "tags": [
+      "Beach Resort",
+      "All-Inclusive",
+      "Family Friendly",
+      "Spa Access",
+      "Pool"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1506929562872-bb421503ef21?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip flights included (1 layover)",
+      "accommodation": "Sunset Beach Pavilion Suite",
+      "activities": [
+        "Scuba Diving Certification Course",
+        "Jet Ski Coast Tour",
+        "Beachfront Spa Day"
+      ],
+      "meals": "Fully Catered Private Chef Included"
+    }
+  },
+  {
+    "id": "bundle-083",
+    "title": "Amalfi Coast Escape: Private Game Reserve Villa",
+    "destination": "Amalfi Coast, Italy",
+    "type": "Safari Experience",
+    "price": 2341,
+    "duration": "6 Days, 5 Nights",
+    "rating": 4.6,
+    "reviewsCount": 191,
+    "tags": [
+      "Safari Experience",
+      "Culture",
+      "Foodie",
+      "Local Guide",
+      "City Center"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + VIP lounge access",
+      "accommodation": "Exclusive Private Game Reserve Villa",
+      "activities": [
+        "Balloon Safari Over Savannah",
+        "Cheetah Conservation Visit",
+        "Elephant Sanctuary Tour"
+      ],
+      "meals": "Breakfast & Lunch Included"
+    }
+  },
+  {
+    "id": "bundle-084",
+    "title": "Bali Escape: Eco-Lodge with Panoramic Mountain",
+    "destination": "Bali, Indonesia",
+    "type": "Mountain Adventure",
+    "price": 1518,
+    "duration": "7 Days, 6 Nights",
+    "rating": 4.7,
+    "reviewsCount": 204,
+    "tags": [
+      "Mountain Adventure",
+      "Wellness",
+      "Yoga Retreat",
+      "All-Inclusive",
+      "Relaxation"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip economy flight included",
+      "accommodation": "Alpine Eco-Lodge with Panoramic Mountain Views",
+      "activities": [
+        "Guided Glacier Summit Hike",
+        "Hot Springs Soaking Session",
+        "Mountain Bike Rental"
+      ],
+      "meals": "All-Inclusive (Meals & Drinks)"
+    }
+  },
+  {
+    "id": "bundle-085",
+    "title": "Swiss Alps Escape: Sunset Ocean-View Villa",
+    "destination": "Swiss Alps, Switzerland",
+    "type": "Villa + Flights",
+    "price": 2195,
+    "duration": "8 Days, 7 Nights",
+    "rating": 4.8,
+    "reviewsCount": 217,
+    "tags": [
+      "Villa + Flights",
+      "Nature",
+      "Wildlife",
+      "Safari",
+      "Camera Friendly"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1540553016722-983e48a2cd10?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip premium economy included",
+      "accommodation": "Luxury Sunset Ocean-View Villa",
+      "activities": [
+        "Helicopter Island Tour",
+        "Couples Spa Ritual",
+        "Gourmet Dinner by Chef"
+      ],
+      "meals": "Breakfast Included Daily"
+    }
+  },
+  {
+    "id": "bundle-086",
+    "title": "Maui Escape: Boutique Hotel Double Room",
+    "destination": "Maui, Hawaii, USA",
+    "type": "City Getaway",
+    "price": 1422,
+    "duration": "9 Days, 8 Nights",
+    "rating": 4.9,
+    "reviewsCount": 230,
+    "tags": [
+      "City Getaway",
+      "Scenic Views",
+      "Infinity Pool",
+      "Romantic",
+      "Highly Rated"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "First-class round-trip flights included",
+      "accommodation": "Historic Boutique Hotel Double Room",
+      "activities": [
+        "Double-Decker Hop-On Bus Ticket",
+        "River Sunset Dinner Cruise",
+        "Rooftop Bar Tasting Tour"
+      ],
+      "meals": "Half-Board (Breakfast & Dinner)"
+    }
+  },
+  {
+    "id": "bundle-087",
+    "title": "Reykjavik Escape: Overwater Bungalow with Lagoon",
+    "destination": "Reykjavik, Iceland",
+    "type": "Beach Resort",
+    "price": 1949,
+    "duration": "10 Days, 9 Nights",
+    "rating": 5,
+    "reviewsCount": 243,
+    "tags": [
+      "Beach Resort",
+      "Active",
+      "Hiking",
+      "Group Tour",
+      "Free Cancellation"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + airport transfer",
+      "accommodation": "Premium Overwater Bungalow with Lagoon Access",
+      "activities": [
+        "Guided Coral Reef Snorkeling",
+        "Sunset Catamaran Sailing",
+        "Paddleboarding Session"
+      ],
+      "meals": "Gourmet Breakfast & Free Drinks"
+    }
+  },
+  {
+    "id": "bundle-088",
+    "title": "Cape Town Escape: Canvas Safari Lodge with",
+    "destination": "Cape Town, South Africa",
+    "type": "Safari Experience",
+    "price": 2476,
+    "duration": "3 Days, 2 Nights",
+    "rating": 4.3,
+    "reviewsCount": 256,
+    "tags": [
+      "Safari Experience",
+      "Luxury",
+      "Beachfront",
+      "Romantic",
+      "Free Wifi"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip flights included (1 layover)",
+      "accommodation": "Luxury Canvas Safari Lodge with Private Deck",
+      "activities": [
+        "Private Wildlife Tracker Tour",
+        "River Boat Crocodile Cruise",
+        "Local Tribal Heritage Visit"
+      ],
+      "meals": "Fully Catered Private Chef Included"
+    }
+  },
+  {
+    "id": "bundle-089",
+    "title": "Maldives Escape: Mountain-View Chalet & Spa",
+    "destination": "Maldives, Maldives",
+    "type": "Mountain Adventure",
+    "price": 1653,
+    "duration": "4 Days, 3 Nights",
+    "rating": 4.4,
+    "reviewsCount": 269,
+    "tags": [
+      "Mountain Adventure",
+      "Adventure",
+      "Guided Tour",
+      "National Park",
+      "Eco-Friendly"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + VIP lounge access",
+      "accommodation": "Charming Mountain-View Chalet & Spa",
+      "activities": [
+        "Snowboarding/Ski Pass Day",
+        "Private Wilderness Trek",
+        "Northern Lights Night Safari"
+      ],
+      "meals": "Breakfast & Lunch Included"
+    }
+  },
+  {
+    "id": "bundle-090",
+    "title": "Banff Escape: Overwater Lagoon Villa",
+    "destination": "Banff, Canada",
+    "type": "Villa + Flights",
+    "price": 2330,
+    "duration": "5 Days, 4 Nights",
+    "rating": 4.5,
+    "reviewsCount": 282,
+    "tags": [
+      "Villa + Flights",
+      "All-Inclusive",
+      "Family Friendly",
+      "Spa Access",
+      "Pool"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip economy flight included",
+      "accommodation": "Secluded Overwater Lagoon Villa",
+      "activities": [
+        "Private Sunset Yacht Cruise",
+        "Wine Tasting Tour",
+        "Local Cooking Class"
+      ],
+      "meals": "All-Inclusive (Meals & Drinks)"
+    }
+  },
+  {
+    "id": "bundle-091",
+    "title": "Kyoto Escape: Studio Apartment in the",
+    "destination": "Kyoto, Japan",
+    "type": "City Getaway",
+    "price": 1557,
+    "duration": "6 Days, 5 Nights",
+    "rating": 4.6,
+    "reviewsCount": 295,
+    "tags": [
+      "City Getaway",
+      "Culture",
+      "Foodie",
+      "Local Guide",
+      "City Center"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip premium economy included",
+      "accommodation": "Designer Studio Apartment in the Art District",
+      "activities": [
+        "Private Historical Landmarks Walk",
+        "Sake & Culinary Food Tour",
+        "Broadway-Style Show Tickets"
+      ],
+      "meals": "Breakfast Included Daily"
+    }
+  },
+  {
+    "id": "bundle-092",
+    "title": "Costa Rica Escape: Bungalow at 5-Star Resort",
+    "destination": "Costa Rica, Costa Rica",
+    "type": "Beach Resort",
+    "price": 2084,
+    "duration": "7 Days, 6 Nights",
+    "rating": 4.7,
+    "reviewsCount": 308,
+    "tags": [
+      "Beach Resort",
+      "Wellness",
+      "Yoga Retreat",
+      "All-Inclusive",
+      "Relaxation"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "First-class round-trip flights included",
+      "accommodation": "Oceanfront Bungalow at 5-Star Resort",
+      "activities": [
+        "Dolphin Watching Cruise",
+        "Private Island Picnic",
+        "Kayaking Through Mangroves"
+      ],
+      "meals": "Half-Board (Breakfast & Dinner)"
+    }
+  },
+  {
+    "id": "bundle-093",
+    "title": "Queenstown Escape: Eco-Wilderness Lodge Camp",
+    "destination": "Queenstown, New Zealand",
+    "type": "Safari Experience",
+    "price": 2611,
+    "duration": "8 Days, 7 Nights",
+    "rating": 4.7,
+    "reviewsCount": 321,
+    "tags": [
+      "Safari Experience",
+      "Nature",
+      "Wildlife",
+      "Safari",
+      "Camera Friendly"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + airport transfer",
+      "accommodation": "Five-Star Eco-Wilderness Lodge Camp",
+      "activities": [
+        "Sunrise & Sunset Open-Jeep Game Drives",
+        "Bush Walk Safari",
+        "Stargazing Astronomy Session"
+      ],
+      "meals": "Gourmet Breakfast & Free Drinks"
+    }
+  },
+  {
+    "id": "bundle-094",
+    "title": "Tulum Escape: Forest Cabin with Outdoor",
+    "destination": "Tulum, Mexico",
+    "type": "Mountain Adventure",
+    "price": 1788,
+    "duration": "9 Days, 8 Nights",
+    "rating": 4.8,
+    "reviewsCount": 334,
+    "tags": [
+      "Mountain Adventure",
+      "Scenic Views",
+      "Infinity Pool",
+      "Romantic",
+      "Highly Rated"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip flights included (1 layover)",
+      "accommodation": "Luxury Forest Cabin with Outdoor Sauna",
+      "activities": [
+        "Helicopter Mountain Landing",
+        "Alpine Photography Tour",
+        "Canyoning Guided Adventure"
+      ],
+      "meals": "Fully Catered Private Chef Included"
+    }
+  },
+  {
+    "id": "bundle-095",
+    "title": "Kyoto Escape: Mountain Chalet with Private",
+    "destination": "Kyoto, Japan",
+    "type": "Villa + Flights",
+    "price": 2465,
+    "duration": "10 Days, 9 Nights",
+    "rating": 4.9,
+    "reviewsCount": 347,
+    "tags": [
+      "Villa + Flights",
+      "Active",
+      "Hiking",
+      "Group Tour",
+      "Free Cancellation"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + VIP lounge access",
+      "accommodation": "Premium Mountain Chalet with Private Hot Tub",
+      "activities": [
+        "Infinity Poolside Cabana Reservation",
+        "Private Beach Dinner",
+        "Snorkeling Excursion"
+      ],
+      "meals": "Breakfast & Lunch Included"
+    }
+  },
+  {
+    "id": "bundle-096",
+    "title": "Petra Escape: City Center Penthouse",
+    "destination": "Petra, Jordan",
+    "type": "City Getaway",
+    "price": 1692,
+    "duration": "3 Days, 2 Nights",
+    "rating": 5,
+    "reviewsCount": 360,
+    "tags": [
+      "City Getaway",
+      "Luxury",
+      "Beachfront",
+      "Romantic",
+      "Free Wifi"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip economy flight included",
+      "accommodation": "Boutique City Center Penthouse",
+      "activities": [
+        "Priority Museum & Art Gallery Entry",
+        "Guided Architecture Tour",
+        "Michelin-Starred Dinner"
+      ],
+      "meals": "All-Inclusive (Meals & Drinks)"
+    }
+  },
+  {
+    "id": "bundle-097",
+    "title": "Cusco Escape: Beachfront Suite with Private",
+    "destination": "Cusco, Peru",
+    "type": "Beach Resort",
+    "price": 2219,
+    "duration": "4 Days, 3 Nights",
+    "rating": 4.4,
+    "reviewsCount": 373,
+    "tags": [
+      "Beach Resort",
+      "Adventure",
+      "Guided Tour",
+      "National Park",
+      "Eco-Friendly"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1439066615861-d1af74d74000?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip premium economy included",
+      "accommodation": "Luxury Beachfront Suite with Private Plunge Pool",
+      "activities": [
+        "Scuba Diving Certification Course",
+        "Jet Ski Coast Tour",
+        "Beachfront Spa Day"
+      ],
+      "meals": "Breakfast Included Daily"
+    }
+  },
+  {
+    "id": "bundle-098",
+    "title": "Phuket Escape: Bush Suite with Watering",
+    "destination": "Phuket, Thailand",
+    "type": "Safari Experience",
+    "price": 2746,
+    "duration": "5 Days, 4 Nights",
+    "rating": 4.4,
+    "reviewsCount": 386,
+    "tags": [
+      "Safari Experience",
+      "All-Inclusive",
+      "Family Friendly",
+      "Spa Access",
+      "Pool"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1549488344-1f9b8d2bd1f3?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "First-class round-trip flights included",
+      "accommodation": "Safari Bush Suite with Watering Hole View",
+      "activities": [
+        "Balloon Safari Over Savannah",
+        "Cheetah Conservation Visit",
+        "Elephant Sanctuary Tour"
+      ],
+      "meals": "Half-Board (Breakfast & Dinner)"
+    }
+  },
+  {
+    "id": "bundle-099",
+    "title": "Paris Escape: Glamping Dome with Glass",
+    "destination": "Paris, France",
+    "type": "Mountain Adventure",
+    "price": 1923,
+    "duration": "6 Days, 5 Nights",
+    "rating": 4.5,
+    "reviewsCount": 399,
+    "tags": [
+      "Mountain Adventure",
+      "Culture",
+      "Foodie",
+      "Local Guide",
+      "City Center"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + airport transfer",
+      "accommodation": "Modern Glamping Dome with Glass Skylight",
+      "activities": [
+        "Guided Glacier Summit Hike",
+        "Hot Springs Soaking Session",
+        "Mountain Bike Rental"
+      ],
+      "meals": "Gourmet Breakfast & Free Drinks"
+    }
+  },
+  {
+    "id": "bundle-100",
+    "title": "Barcelona Escape: 5-Star Cliffside Villa with",
+    "destination": "Barcelona, Spain",
+    "type": "Villa + Flights",
+    "price": 2600,
+    "duration": "7 Days, 6 Nights",
+    "rating": 4.6,
+    "reviewsCount": 412,
+    "tags": [
+      "Villa + Flights",
+      "Wellness",
+      "Yoga Retreat",
+      "All-Inclusive",
+      "Relaxation"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip flights included (1 layover)",
+      "accommodation": "Private 5-Star Cliffside Villa with Infinity Pool",
+      "activities": [
+        "Helicopter Island Tour",
+        "Couples Spa Ritual",
+        "Gourmet Dinner by Chef"
+      ],
+      "meals": "Fully Catered Private Chef Included"
+    }
+  },
+  {
+    "id": "bundle-101",
+    "title": "Santorini Escape: Luxury Suite Overlooking Skylines",
+    "destination": "Santorini, Greece",
+    "type": "City Getaway",
+    "price": 1827,
+    "duration": "8 Days, 7 Nights",
+    "rating": 4.7,
+    "reviewsCount": 425,
+    "tags": [
+      "City Getaway",
+      "Nature",
+      "Wildlife",
+      "Safari",
+      "Camera Friendly"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + VIP lounge access",
+      "accommodation": "Modern Luxury Suite Overlooking Skylines",
+      "activities": [
+        "Double-Decker Hop-On Bus Ticket",
+        "River Sunset Dinner Cruise",
+        "Rooftop Bar Tasting Tour"
+      ],
+      "meals": "Breakfast & Lunch Included"
+    }
+  },
+  {
+    "id": "bundle-102",
+    "title": "Kyoto Escape: Beach Pavilion Suite",
+    "destination": "Kyoto, Japan",
+    "type": "Beach Resort",
+    "price": 2354,
+    "duration": "9 Days, 8 Nights",
+    "rating": 4.8,
+    "reviewsCount": 438,
+    "tags": [
+      "Beach Resort",
+      "Scenic Views",
+      "Infinity Pool",
+      "Romantic",
+      "Highly Rated"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1506929562872-bb421503ef21?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip economy flight included",
+      "accommodation": "Sunset Beach Pavilion Suite",
+      "activities": [
+        "Guided Coral Reef Snorkeling",
+        "Sunset Catamaran Sailing",
+        "Paddleboarding Session"
+      ],
+      "meals": "All-Inclusive (Meals & Drinks)"
+    }
+  },
+  {
+    "id": "bundle-103",
+    "title": "Amalfi Coast Escape: Private Game Reserve Villa",
+    "destination": "Amalfi Coast, Italy",
+    "type": "Safari Experience",
+    "price": 2881,
+    "duration": "10 Days, 9 Nights",
+    "rating": 4.8,
+    "reviewsCount": 451,
+    "tags": [
+      "Safari Experience",
+      "Active",
+      "Hiking",
+      "Group Tour",
+      "Free Cancellation"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip premium economy included",
+      "accommodation": "Exclusive Private Game Reserve Villa",
+      "activities": [
+        "Private Wildlife Tracker Tour",
+        "River Boat Crocodile Cruise",
+        "Local Tribal Heritage Visit"
+      ],
+      "meals": "Breakfast Included Daily"
+    }
+  },
+  {
+    "id": "bundle-104",
+    "title": "Bali Escape: Eco-Lodge with Panoramic Mountain",
+    "destination": "Bali, Indonesia",
+    "type": "Mountain Adventure",
+    "price": 2058,
+    "duration": "3 Days, 2 Nights",
+    "rating": 4.9,
+    "reviewsCount": 14,
+    "tags": [
+      "Mountain Adventure",
+      "Luxury",
+      "Beachfront",
+      "Romantic",
+      "Free Wifi"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "First-class round-trip flights included",
+      "accommodation": "Alpine Eco-Lodge with Panoramic Mountain Views",
+      "activities": [
+        "Snowboarding/Ski Pass Day",
+        "Private Wilderness Trek",
+        "Northern Lights Night Safari"
+      ],
+      "meals": "Half-Board (Breakfast & Dinner)"
+    }
+  },
+  {
+    "id": "bundle-105",
+    "title": "Swiss Alps Escape: Sunset Ocean-View Villa",
+    "destination": "Swiss Alps, Switzerland",
+    "type": "Villa + Flights",
+    "price": 2735,
+    "duration": "4 Days, 3 Nights",
+    "rating": 4.3,
+    "reviewsCount": 27,
+    "tags": [
+      "Villa + Flights",
+      "Adventure",
+      "Guided Tour",
+      "National Park",
+      "Eco-Friendly"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1540553016722-983e48a2cd10?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + airport transfer",
+      "accommodation": "Luxury Sunset Ocean-View Villa",
+      "activities": [
+        "Private Sunset Yacht Cruise",
+        "Wine Tasting Tour",
+        "Local Cooking Class"
+      ],
+      "meals": "Gourmet Breakfast & Free Drinks"
+    }
+  },
+  {
+    "id": "bundle-106",
+    "title": "Maui Escape: Boutique Hotel Double Room",
+    "destination": "Maui, Hawaii, USA",
+    "type": "City Getaway",
+    "price": 1962,
+    "duration": "5 Days, 4 Nights",
+    "rating": 4.4,
+    "reviewsCount": 40,
+    "tags": [
+      "City Getaway",
+      "All-Inclusive",
+      "Family Friendly",
+      "Spa Access",
+      "Pool"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip flights included (1 layover)",
+      "accommodation": "Historic Boutique Hotel Double Room",
+      "activities": [
+        "Private Historical Landmarks Walk",
+        "Sake & Culinary Food Tour",
+        "Broadway-Style Show Tickets"
+      ],
+      "meals": "Fully Catered Private Chef Included"
+    }
+  },
+  {
+    "id": "bundle-107",
+    "title": "Reykjavik Escape: Overwater Bungalow with Lagoon",
+    "destination": "Reykjavik, Iceland",
+    "type": "Beach Resort",
+    "price": 2489,
+    "duration": "6 Days, 5 Nights",
+    "rating": 4.5,
+    "reviewsCount": 53,
+    "tags": [
+      "Beach Resort",
+      "Culture",
+      "Foodie",
+      "Local Guide",
+      "City Center"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Direct flights included + VIP lounge access",
+      "accommodation": "Premium Overwater Bungalow with Lagoon Access",
+      "activities": [
+        "Dolphin Watching Cruise",
+        "Private Island Picnic",
+        "Kayaking Through Mangroves"
+      ],
+      "meals": "Breakfast & Lunch Included"
+    }
+  },
+  {
+    "id": "bundle-108",
+    "title": "Cape Town Escape: Canvas Safari Lodge with",
+    "destination": "Cape Town, South Africa",
+    "type": "Safari Experience",
+    "price": 3016,
+    "duration": "7 Days, 6 Nights",
+    "rating": 4.5,
+    "reviewsCount": 66,
+    "tags": [
+      "Safari Experience",
+      "Wellness",
+      "Yoga Retreat",
+      "All-Inclusive",
+      "Relaxation"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip economy flight included",
+      "accommodation": "Luxury Canvas Safari Lodge with Private Deck",
+      "activities": [
+        "Sunrise & Sunset Open-Jeep Game Drives",
+        "Bush Walk Safari",
+        "Stargazing Astronomy Session"
+      ],
+      "meals": "All-Inclusive (Meals & Drinks)"
+    }
+  },
+  {
+    "id": "bundle-109",
+    "title": "Maldives Escape: Mountain-View Chalet & Spa",
+    "destination": "Maldives, Maldives",
+    "type": "Mountain Adventure",
+    "price": 2193,
+    "duration": "8 Days, 7 Nights",
+    "rating": 4.6,
+    "reviewsCount": 79,
+    "tags": [
+      "Mountain Adventure",
+      "Nature",
+      "Wildlife",
+      "Safari",
+      "Camera Friendly"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "Round-trip premium economy included",
+      "accommodation": "Charming Mountain-View Chalet & Spa",
+      "activities": [
+        "Helicopter Mountain Landing",
+        "Alpine Photography Tour",
+        "Canyoning Guided Adventure"
+      ],
+      "meals": "Breakfast Included Daily"
+    }
+  },
+  {
+    "id": "bundle-110",
+    "title": "Banff Escape: Overwater Lagoon Villa",
+    "destination": "Banff, Canada",
+    "type": "Villa + Flights",
+    "price": 2870,
+    "duration": "9 Days, 8 Nights",
+    "rating": 4.7,
+    "reviewsCount": 92,
+    "tags": [
+      "Villa + Flights",
+      "Scenic Views",
+      "Infinity Pool",
+      "Romantic",
+      "Highly Rated"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80",
+    "details": {
+      "flights": "First-class round-trip flights included",
+      "accommodation": "Secluded Overwater Lagoon Villa",
+      "activities": [
+        "Infinity Poolside Cabana Reservation",
+        "Private Beach Dinner",
+        "Snorkeling Excursion"
+      ],
+      "meals": "Half-Board (Breakfast & Dinner)"
+    }
+  }
+]
